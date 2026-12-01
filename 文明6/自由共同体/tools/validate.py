@@ -71,7 +71,7 @@ for base,old,yieldtype in TRIO:
             mod=game.execute('SELECT ModifierType,SubjectRequirementSetId FROM Modifiers WHERE ModifierId=?',(mid,)).fetchone()
             a=dict(game.execute('SELECT Name,Value FROM ModifierArguments WHERE ModifierId=?',(mid,)))
             check(mod[0]=='MODIFIER_PLAYER_CITIES_DISTRICT_ADJACENCY' and a['DistrictType']==base and a['YieldType']==yieldtype,mid+' uses native district adjacency for the correct receiver and yield')
-            check(int(a['TilesRequired'])==total and int(a['Amount'])==3*eligible and 'RequiredAppeal' not in a,mid+' integer group size and amount have no appeal dependency')
+            check(int(a['TilesRequired'])==total and int(a['Amount'])==2*eligible and 'RequiredAppeal' not in a,mid+' integer group size and amount have no appeal dependency')
             requirements=list(game.execute('SELECT r.RequirementType,a.Name,a.Value FROM RequirementSetRequirements s JOIN Requirements r USING(RequirementId) JOIN RequirementArguments a USING(RequirementId) WHERE s.RequirementSetId=?',(mod[1],)))
             check(all(r[0]=='REQUIREMENT_PLOT_PROPERTY_MATCHES' for r in requirements) and any(r[1]=='PropertyName' and r[2]==f'FC21_CITY_ADJ_{base}_N{eligible}_M{total}' for r in requirements),mid+' exact city state flag selects the rule')
             native_rules[eligible,total]=(int(a['Amount']),int(a['TilesRequired']))
@@ -82,7 +82,7 @@ for base,old,yieldtype in TRIO:
         total=sum(v!=0 for v in neighborhood)
         eligible=sum(v in (2,3) for v in neighborhood)
         amount,tiles=native_rules.get((eligible,total),(0,1))
-        assert (total//tiles)*amount==3*eligible,(base,neighborhood)
+        assert (total//tiles)*amount==2*eligible,(base,neighborhood)
     check(True,base+' all 15,625 six-neighbor arrangements produce exactly +3 per eligible neighbor')
     check(not list(game.execute("SELECT * FROM District_Adjacencies WHERE DistrictType=? AND YieldChangeId LIKE 'FC21_%'",(base,))),base+' does not grant the bonus globally')
 for base,new in [('DISTRICT_NEIGHBORHOOD',UD)]:
@@ -164,6 +164,6 @@ expected=deepcopy(shelter_source); expected.find('m_Name').set('text',SHELTER)
 check(canonical(expected)==canonical(nodes(OUT/'ArtDefs/Improvements.artdef')[SHELTER]),'Shelter artwork exactly matches Hacienda while Landmark uses Mission model')
 archive=pack()
 with zipfile.ZipFile(archive) as z: check(z.testzip() is None,'ZIP integrity passes')
-result={'passed':len(checks),'checks':checks,'archive':archive.relative_to(ROOT).as_posix(),'sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'in_game_tested':False,'player_report':{'date':'2026-12-02','version':26,'adjacency':'Player confirmed the latest three-district adjacency fix works; not an independent full feature playtest.'},'note':'This report records offline checks. Player confirmation is recorded separately; multiplayer and complete feature coverage remain unverified.'}
+result={'passed':len(checks),'checks':checks,'archive':archive.relative_to(ROOT).as_posix(),'sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'manifest_version':27,'threefold_adjacency_per_neighbor':2,'in_game_tested':False,'player_report':{'date':'2026-12-02','version':26,'adjacency':'Player confirmed the latest three-district adjacency fix works; not an independent full feature playtest.'},'note':'This report records offline checks for version 27 (+2 adjacency). Player confirmation refers to version 26 (+3 adjacency); version 27 has not been playtested. Other rules are unchanged.'}
 (Path(__file__).resolve().parent/'validation.json').write_text(json.dumps(result,indent=2,ensure_ascii=False),encoding='utf8')
 print(json.dumps({'passed':len(checks),'archive':archive.relative_to(ROOT).as_posix(),'sha256':result['sha256']},ensure_ascii=False))

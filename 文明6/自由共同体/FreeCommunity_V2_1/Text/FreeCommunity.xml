@@ -50,10 +50,10 @@
       <Text>+{1_num} adjacency from Threefold Power.</Text>
     </Row>
     <Row Tag="LOC_FC21_LA_DESC" Language="zh_Hans_CN">
-      <Text>圣地、学院、剧院广场每相邻一个另外两类区域，额外获得+3对应产出的相邻加成，可跨城市累计。同类区域及其他区域不提供本能力的额外加成，原版相邻规则正常保留。三种区域建造速度+100%（与北条时宗的半价机制相同），使用原版区域及其全部外观。</Text>
+      <Text>圣地、学院、剧院广场每相邻一个另外两类区域，额外获得+2对应产出的相邻加成，可跨城市累计。同类区域及其他区域不提供本能力的额外加成，原版相邻规则正常保留。三种区域建造速度+100%（与北条时宗的半价机制相同），使用原版区域及其全部外观。</Text>
     </Row>
     <Row Tag="LOC_FC21_LA_DESC" Language="en_US">
-      <Text>Each Holy Site, Campus and Theater Square gains +3 additional adjacency for every adjacent district of either of the other two types, including districts of neighboring cities. Same-type and unrelated districts provide only their normal adjacency. These three districts receive +100% construction Production using Hojo Tokimune’s mechanism, and retain all original artwork.</Text>
+      <Text>Each Holy Site, Campus and Theater Square gains +2 additional adjacency for every adjacent district of either of the other two types, including districts of neighboring cities. Same-type and unrelated districts provide only their normal adjacency. These three districts receive +100% construction Production using Hojo Tokimune’s mechanism, and retain all original artwork.</Text>
     </Row>
     <Row Tag="LOC_FC21_SHELTER_NAME" Language="zh_Hans_CN">
       <Text>收容所</Text>

@@ -107,7 +107,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M1', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M1', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M1', 'TilesRequired', 1);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M1', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M1', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M1', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N1_M1');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M2', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -119,7 +119,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M2', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M2', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M2', 'TilesRequired', 2);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M2', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M2', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M2', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N1_M2');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M2', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -131,7 +131,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M2', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M2', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M2', 'TilesRequired', 2);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M2', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M2', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M2', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N2_M2');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M3', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -143,7 +143,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M3', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M3', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M3', 'TilesRequired', 3);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M3', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M3', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M3', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N1_M3');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M3', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -155,7 +155,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M3', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M3', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M3', 'TilesRequired', 3);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M3', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M3', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M3', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N2_M3');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M3', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -167,7 +167,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M3', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M3', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M3', 'TilesRequired', 3);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M3', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M3', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M3', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N3_M3');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -179,7 +179,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M4', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M4', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M4', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M4', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N1_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -191,7 +191,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M4', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M4', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M4', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M4', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N2_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -203,7 +203,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M4', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M4', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M4', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M4', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N3_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -215,7 +215,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M4', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M4', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M4', 'Amount', 12);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M4', 'Amount', 8);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N4_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -227,7 +227,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M5', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M5', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M5', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M5', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N1_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -239,7 +239,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M5', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M5', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M5', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M5', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N2_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -251,7 +251,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M5', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M5', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M5', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M5', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N3_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -263,7 +263,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M5', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M5', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M5', 'Amount', 12);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M5', 'Amount', 8);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N4_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -275,7 +275,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M5', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M5', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M5', 'Amount', 15);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M5', 'Amount', 10);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N5_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -287,7 +287,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M6', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M6', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M6', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M6', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N1_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N1_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -299,7 +299,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M6', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M6', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M6', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M6', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N2_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N2_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -311,7 +311,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M6', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M6', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M6', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M6', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N3_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N3_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -323,7 +323,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M6', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M6', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M6', 'Amount', 12);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M6', 'Amount', 8);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N4_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N4_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -335,7 +335,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M6', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M6', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M6', 'Amount', 15);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M6', 'Amount', 10);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N5_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N5_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -347,7 +347,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6', 'DistrictType', 'DISTRICT_HOLY_SITE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6', 'YieldType', 'YIELD_FAITH');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6', 'Amount', 18);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6', 'Amount', 12);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6');
 INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", "SubjectRequirementSetId") VALUES ('FC21_FAST_DISTRICT_CAMPUS', 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION', NULL, NULL);
@@ -363,7 +363,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M1', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M1', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M1', 'TilesRequired', 1);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M1', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M1', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M1', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N1_M1');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M2', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -375,7 +375,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M2', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M2', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M2', 'TilesRequired', 2);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M2', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M2', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M2', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N1_M2');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M2', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -387,7 +387,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M2', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M2', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M2', 'TilesRequired', 2);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M2', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M2', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M2', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N2_M2');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M3', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -399,7 +399,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M3', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M3', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M3', 'TilesRequired', 3);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M3', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M3', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M3', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N1_M3');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M3', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -411,7 +411,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M3', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M3', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M3', 'TilesRequired', 3);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M3', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M3', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M3', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N2_M3');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M3', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -423,7 +423,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M3', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M3', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M3', 'TilesRequired', 3);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M3', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M3', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M3', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N3_M3');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -435,7 +435,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M4', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M4', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M4', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M4', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N1_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -447,7 +447,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M4', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M4', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M4', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M4', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N2_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -459,7 +459,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M4', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M4', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M4', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M4', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N3_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -471,7 +471,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M4', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M4', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M4', 'Amount', 12);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M4', 'Amount', 8);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N4_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -483,7 +483,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M5', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M5', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M5', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M5', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N1_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -495,7 +495,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M5', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M5', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M5', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M5', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N2_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -507,7 +507,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M5', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M5', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M5', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M5', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N3_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -519,7 +519,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M5', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M5', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M5', 'Amount', 12);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M5', 'Amount', 8);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N4_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -531,7 +531,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M5', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M5', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M5', 'Amount', 15);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M5', 'Amount', 10);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N5_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -543,7 +543,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M6', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M6', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M6', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M6', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N1_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N1_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -555,7 +555,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M6', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M6', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M6', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M6', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N2_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N2_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -567,7 +567,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M6', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M6', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M6', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M6', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N3_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N3_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -579,7 +579,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M6', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M6', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M6', 'Amount', 12);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M6', 'Amount', 8);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N4_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N4_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -591,7 +591,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M6', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M6', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M6', 'Amount', 15);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M6', 'Amount', 10);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N5_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N5_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N6_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -603,7 +603,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N6_M6', 'DistrictType', 'DISTRICT_CAMPUS');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N6_M6', 'YieldType', 'YIELD_SCIENCE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N6_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N6_M6', 'Amount', 18);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N6_M6', 'Amount', 12);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_CAMPUS_N6_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_CAMPUS_N6_M6');
 INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", "SubjectRequirementSetId") VALUES ('FC21_FAST_DISTRICT_THEATER', 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION', NULL, NULL);
@@ -619,7 +619,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M1', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M1', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M1', 'TilesRequired', 1);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M1', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M1', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M1', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N1_M1');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M2', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -631,7 +631,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M2', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M2', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M2', 'TilesRequired', 2);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M2', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M2', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M2', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N1_M2');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M2', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -643,7 +643,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M2', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M2', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M2', 'TilesRequired', 2);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M2', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M2', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M2', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N2_M2');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M3', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -655,7 +655,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M3', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M3', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M3', 'TilesRequired', 3);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M3', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M3', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M3', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N1_M3');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M3', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -667,7 +667,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M3', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M3', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M3', 'TilesRequired', 3);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M3', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M3', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M3', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N2_M3');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M3', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -679,7 +679,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M3', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M3', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M3', 'TilesRequired', 3);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M3', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M3', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M3', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N3_M3');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -691,7 +691,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M4', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M4', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M4', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M4', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N1_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -703,7 +703,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M4', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M4', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M4', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M4', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N2_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -715,7 +715,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M4', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M4', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M4', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M4', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N3_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M4', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -727,7 +727,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M4', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M4', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M4', 'TilesRequired', 4);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M4', 'Amount', 12);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M4', 'Amount', 8);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M4', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N4_M4');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -739,7 +739,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M5', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M5', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M5', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M5', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N1_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -751,7 +751,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M5', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M5', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M5', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M5', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N2_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -763,7 +763,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M5', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M5', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M5', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M5', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N3_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -775,7 +775,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M5', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M5', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M5', 'Amount', 12);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M5', 'Amount', 8);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N4_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M5', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -787,7 +787,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M5', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M5', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M5', 'TilesRequired', 5);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M5', 'Amount', 15);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M5', 'Amount', 10);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M5', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N5_M5');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -799,7 +799,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M6', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M6', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M6', 'Amount', 3);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M6', 'Amount', 2);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N1_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N1_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -811,7 +811,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M6', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M6', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M6', 'Amount', 6);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M6', 'Amount', 4);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N2_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N2_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -823,7 +823,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M6', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M6', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M6', 'Amount', 9);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M6', 'Amount', 6);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N3_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N3_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -835,7 +835,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M6', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M6', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M6', 'Amount', 12);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M6', 'Amount', 8);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N4_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N4_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -847,7 +847,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M6', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M6', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M6', 'Amount', 15);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M6', 'Amount', 10);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N5_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N5_M6');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_ADJ_DISTRICT_THEATER_N6_M6', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
@@ -859,7 +859,7 @@ INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", 
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N6_M6', 'DistrictType', 'DISTRICT_THEATER');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N6_M6', 'YieldType', 'YIELD_CULTURE');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N6_M6', 'TilesRequired', 6);
-INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N6_M6', 'Amount', 18);
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N6_M6', 'Amount', 12);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_ADJ_DISTRICT_THEATER_N6_M6', 'Description', 'LOC_FC21_TRINITY_ADJ');
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_THREEFOLD', 'FC21_ADJ_DISTRICT_THEATER_N6_M6');
 INSERT INTO "Adjacency_YieldChanges" ("ID", "Description", "YieldType", "YieldChange", "TilesRequired", "AdjacentDistrict") VALUES ('FC21_ASSOC_DISTRICT_HOLY_SITE_YIELD_FOOD', 'LOC_FC21_ASSOC_ADJ_DISTRICT_HOLY_SITE', 'YIELD_FOOD', 3, 1, 'DISTRICT_HOLY_SITE');

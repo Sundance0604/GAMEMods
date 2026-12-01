@@ -54,7 +54,7 @@ local function AdjBonus()
     for m=1,6 do
         for n=1,m do
             local active=center:GetProperty('FC21_CITY_ADJ_'..receiver..'_N'..n..'_M'..m) or 0;
-            result=result+active*math.floor(actualTotal/m)*3*n;
+            result=result+active*math.floor(actualTotal/m)*2*n;
         end
     end
     return result;
@@ -63,30 +63,30 @@ for count=0,6 do
     plot.neighbors={};
     for n=0,count-1 do plot.neighbors[n]=Neighbor(n%2==0 and 1 or 2);end
     Events.DistrictAddedToMap.Fire(2);
-    check(AdjBonus()==3*count,'exact district adjacency count '..count);
+    check(AdjBonus()==2*count,'exact district adjacency count '..count);
 end
 plot.neighbors={[0]=Neighbor(0),[1]=Neighbor(3),[2]=Neighbor(-1)};
 Events.DistrictRemovedFromMap.Fire(2);
 check(AdjBonus()==0,'same-type and unrelated districts excluded, removal clears old bonus');
 plot.neighbors={[0]=Neighbor(4),[1]=Neighbor(2)};
 Events.DistrictAddedToMap.Fire(2);
-check(AdjBonus()==6,'foreign replacement campus plus theater counts +6');
+check(AdjBonus()==4,'foreign replacement campus plus theater counts +4');
 local oldPlayers=UiEnvironment.Players;
 UiEnvironment.Players=false;
 -- A torn-down UI context during reload must not reach a stale closure.
 -- nil cannot shadow _G in this test facade, so use an empty table instead.
 UiEnvironment.Players={}; ContextPtr.Init(); UiEnvironment.Players=oldPlayers;
-check(AdjBonus()==6,'UI reload with no player objects is safe');
+check(AdjBonus()==4,'UI reload with no player objects is safe');
 print('PASS '..passed..' total Lua behavior checks, including read-only UI and adjacency');
 -- The user's exact cross-city Holy Site example: another Holy Site and an
 -- Industrial Zone must not count; each of TWO Campuses counts individually.
 plot.neighbors={[0]=Neighbor(0),[1]=Neighbor(5),[2]=Neighbor(1),[3]=Neighbor(1),[4]=Neighbor(2),[5]=Neighbor(-1)};
 Events.DistrictAddedToMap.Fire(2);
-check(AdjBonus()==9 and plot:GetProperty('FC21_ADJACENCY_NEIGHBORS')==3,'Holy Site + 2 Campuses + Theater + Industrial Zone yields exactly +9 extra');
+check(AdjBonus()==6 and plot:GetProperty('FC21_ADJACENCY_NEIGHBORS')==3,'Holy Site + 2 Campuses + Theater + Industrial Zone yields exactly +6 extra');
 for receiver=0,2 do
     Human.districts[1].GetType=function()return receiver;end;
     plot.neighbors={[0]=Neighbor(receiver),[1]=Neighbor((receiver+1)%3),[2]=Neighbor((receiver+1)%3),[3]=Neighbor((receiver+2)%3),[4]=Neighbor(5)};
     Events.DistrictAddedToMap.Fire(1);
-    check(AdjBonus()==9,'cross-type count and same-type exclusion for receiver '..receiver);
+    check(AdjBonus()==6,'cross-type count and same-type exclusion for receiver '..receiver);
 end
 print('PASS '..passed..' total Lua behavior checks');

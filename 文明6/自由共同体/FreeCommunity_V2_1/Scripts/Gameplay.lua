@@ -47,7 +47,7 @@ local function RefreshAdjacency(playerID)
             SetIfChanged(plot, "FC21_ADJACENCY_ALL_DISTRICTS", total);
             if plot:GetProperty("FC21_ADJACENCY_NEIGHBORS") ~= count then
                 SetIfChanged(plot, "FC21_ADJACENCY_NEIGHBORS", count);
-                print('[FC21] ADJ count', playerID, name, x, y, count, 'expected extra', 3*count);
+                print('[FC21] ADJ count', playerID, name, x, y, count, 'expected extra', 2*count);
             end
         end
     end
@@ -97,5 +97,5 @@ Events.DistrictAddedToMap.Add(RefreshAll);
 Events.DistrictRemovedFromMap.Add(RefreshAll);
 Events.CityAddedToMap.Add(RefreshAll);
 Events.PlayerTurnActivated.Add(Refresh);
-print('[FC21] Gameplay revision 26 initialized; native grouped district adjacency');
+print('[FC21] Gameplay revision 27 initialized; native grouped district adjacency');
 RefreshAll();

@@ -37,7 +37,7 @@ Events.PlayerTurnActivated.Add(Refresh);
 Events.LoadGameViewStateDone.Add(RefreshAll);
 Events.CityAddedToMap.Add(Refresh);
 ContextPtr:SetInitHandler(RefreshAll);
-print('[FC21] UI bridge revision 26 initialized');
+print('[FC21] UI bridge revision 27 initialized');
 local function Diagnose()
     if Players == nil or GameInfo.Yields == nil then return; end
     for _,id in ipairs(PlayerManager.GetAliveIDs()) do

@@ -251,12 +251,14 @@
     "ZIP integrity passes"
   ],
   "archive": "FreeCommunity_V2_1.zip",
-  "sha256": "4c14aa6ac33d65002ea44b2c9d73c81c6f4a464eef594410afce54e863f84fca",
+  "sha256": "ad6ff98c54954f070a211e9ae681a14f6077ea911a9a30d5566c1c35bd104189",
+  "manifest_version": 27,
+  "threefold_adjacency_per_neighbor": 2,
   "in_game_tested": false,
   "player_report": {
     "date": "2026-12-02",
     "version": 26,
     "adjacency": "Player confirmed the latest three-district adjacency fix works; not an independent full feature playtest."
   },
-  "note": "This report records offline checks. Player confirmation is recorded separately; multiplayer and complete feature coverage remain unverified."
+  "note": "This report records offline checks for version 27 (+2 adjacency). Player confirmation refers to version 26 (+3 adjacency); version 27 has not been playtested. Other rules are unchanged."
 }

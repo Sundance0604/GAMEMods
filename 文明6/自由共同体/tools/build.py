@@ -99,7 +99,7 @@ def build_data():
     # Keep all three original districts. Use Hojo's native +100% district
     # production modifier, including its ordinary additive stacking behavior.
     # Use the native district adjacency effect. If N of M adjacent districts
-    # qualify, grant 3*N per group of M districts: floor(M/M)*3*N = 3*N.
+    # qualify, grant 2*N per group of M districts: floor(M/M)*2*N = 2*N.
     # Exact city flags select just one (N,M) rule. This avoids appeal-based
     # effects, replacement districts and phantom civics, and retains real
     # adjacency yields and normal adjacency-doubling policies.
@@ -114,7 +114,7 @@ def build_data():
                 reqset(sid,pr)
                 modifier(pr,'MODIFIER_PLAYER_CITIES_DISTRICT_ADJACENCY',
                          {'DistrictType':base,'YieldType':yieldtype,'TilesRequired':total,
-                          'Amount':3*eligible,'Description':'LOC_FC21_TRINITY_ADJ'},LA,subject=sid)
+                          'Amount':2*eligible,'Description':'LOC_FC21_TRINITY_ADJ'},LA,subject=sid)
     for base,_,_ in TRIO:
         for y in ['YIELD_FOOD','YIELD_GOLD']:
             aid=f'FC21_ASSOC_{base}_{y}'
@@ -161,7 +161,7 @@ TEXT={
 'LOC_FC21_UA_DESC':('所有军事政策槽转换为通配政策槽。通配槽中每启用一张非军事政策卡，所有城市获得+1 [ICON_Production] 生产力；每提升一级政体，该数值增加2。酋邦为0级，T0至T4每张卡分别提供+1/+3/+5/+7/+9。原生和转换而来的通配槽均适用；经济槽与外交槽中的卡不计入。','All Military policy slots become Wildcard slots. Each non-Military policy in a Wildcard slot grants +1 Production to every city, plus 2 per government tier. Chiefdom is tier 0: tiers 0–4 grant +1/+3/+5/+7/+9 per eligible policy. Includes both native and converted Wildcard slots.'),
 'LOC_FC21_LA_NAME':('三相之力','Threefold Power'),
 'LOC_FC21_TRINITY_ADJ':('来自三相之力的+{1_num}相邻加成。','+{1_num} adjacency from Threefold Power.'),
-'LOC_FC21_LA_DESC':('圣地、学院、剧院广场每相邻一个另外两类区域，额外获得+3对应产出的相邻加成，可跨城市累计。同类区域及其他区域不提供本能力的额外加成，原版相邻规则正常保留。三种区域建造速度+100%（与北条时宗的半价机制相同），使用原版区域及其全部外观。','Each Holy Site, Campus and Theater Square gains +3 additional adjacency for every adjacent district of either of the other two types, including districts of neighboring cities. Same-type and unrelated districts provide only their normal adjacency. These three districts receive +100% construction Production using Hojo Tokimune’s mechanism, and retain all original artwork.'),
+'LOC_FC21_LA_DESC':('圣地、学院、剧院广场每相邻一个另外两类区域，额外获得+2对应产出的相邻加成，可跨城市累计。同类区域及其他区域不提供本能力的额外加成，原版相邻规则正常保留。三种区域建造速度+100%（与北条时宗的半价机制相同），使用原版区域及其全部外观。','Each Holy Site, Campus and Theater Square gains +2 additional adjacency for every adjacent district of either of the other two types, including districts of neighboring cities. Same-type and unrelated districts provide only their normal adjacency. These three districts receive +100% construction Production using Hojo Tokimune’s mechanism, and retain all original artwork.'),
 'LOC_FC21_SHELTER_NAME':('收容所','Shelter'),
 'LOC_FC21_SHELTER_DESC':('砌砖科技（金字塔所需科技）解锁，由建造者修建。只能修在冻土、冻土丘陵、沙漠、沙漠丘陵，可修在沙漠泛滥平原。不限制建造数量，允许相邻建造。+1 [ICON_Food] 食物、+1 [ICON_Production] 生产力；研究教育科技后，全国收容所提升至+2食物、+2生产力、+1 [ICON_Faith] 信仰。使用大哥伦比亚庄园的图标与模型；地块产出需要市民工作。','Builder improvement unlocked at Masonry, the Pyramids technology. Only on Tundra, Tundra Hills, Desert or Desert Hills, including Desert Floodplains. No per-city limit; adjacent Shelters are allowed. +1 Food and +1 Production; Education upgrades all Shelters to +2 Food, +2 Production and +1 Faith. Uses the Hacienda icon and model. Tile yields require a working citizen.'),
 'LOC_FC21_UD_NAME':('自由结社','Free Association'),
@@ -269,7 +269,7 @@ def build_art():
     xml('FreeCommunity.dep',dep)
 
 def manifest():
-    root=ET.Element('Mod',id=MODID,version='26'); p=ET.SubElement(root,'Properties')
+    root=ET.Element('Mod',id=MODID,version='27'); p=ET.SubElement(root,'Properties')
     for key,value in [('Name','自由共同体 · V2.1 / Free Community'),('Description','文化驱动制度，制度创造生产力。三相异类区域相邻、传教团城市地标与收容所。需要风云变幻及玛雅/大哥伦比亚DLC。'),('Authors','Local custom civilization'),('Teaser','自由共同体 V2.1'),('CompatibleVersions','2.0'),('AffectsSavedGames','1')]: ET.SubElement(p,key).text=value
     deps=ET.SubElement(root,'Dependencies'); ET.SubElement(deps,'Mod',id='4873eb62-8ccc-4574-b784-dda455e74e68',title='Gathering Storm')
     for folder in ['GranColombia_Maya']:

@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "civilization_mod_version": 4,
+  "civilization_mod_id": "c89327ca-1a6b-5d08-9251-f0bd388598f4",
+  "pantheon_mod_id": "a3941459-d11f-5dc7-bcad-98b7de9c630e",
+  "separate_enable_switches": true,
+  "no_civilization_mod_dependency": true,
+  "no_bundled_pantheon_actions_or_files": true,
+  "original_source_unchanged": true,
+  "pantheon": {
+    "name": "万象女神（六合一）",
+    "belief_type": "BELIEF_FCAC_NATURE_GODDESS",
+    "source_beliefs": [
+      "BELIEF_GODDESS_OF_THE_HUNT",
+      "BELIEF_EARTH_GODDESS",
+      "BELIEF_DANCE_OF_THE_AURORA",
+      "BELIEF_DESERT_FOLKLORE",
+      "BELIEF_SACRED_PATH",
+      "BELIEF_RELIGIOUS_SETTLEMENTS"
+    ],
+    "top_level_effects": 10,
+    "nested_effects_included": 14,
+    "all_original_beliefs_and_modifiers_unchanged": true,
+    "repeated_load": "passed",
+    "new_foreign_key_errors": 0,
+    "localization_languages": [
+      "zh_Hans_CN",
+      "zh_Hant_HK",
+      "en_US"
+    ],
+    "icon_alias_sql": "passed against a schema fixture; in-game atlas not inspected",
+    "engine_type_hash": "game-provided Make_Hash trigger omitted in offline copy; requires game runtime",
+    "yields_and_requirements": "matched local Gathering Storm gameplay database",
+    "tested_without_infinite_civilization": true,
+    "in_game_tested": false
+  }
+}

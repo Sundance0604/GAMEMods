@@ -1,0 +1,34 @@
+{
+  "recorded_on": "2026-12-02",
+  "free_community": {
+    "design_version": "V2.1",
+    "manifest_version": 26,
+    "offline_database_checks_passed": 248,
+    "lua_behavior_checks_passed": 33,
+    "runtime_source_matches_player_tested_copy": "Yes, excluding updated documentation and normalized text line endings.",
+    "player_report": "Player confirmed the latest three-district adjacency fix succeeded.",
+    "independent_full_gameplay_test": false,
+    "multiplayer_tested": false
+  },
+  "infinite_civilization_patch": {
+    "original_files_verified": 460,
+    "changed_or_added_files": 19,
+    "rebuilt_files_verified": 475,
+    "wrong_baseline_rejected_before_output_creation": true,
+    "existing_output_preserved": true,
+    "nested_input_output_rejected": true,
+    "in_game_tested": false
+  },
+  "publication": {
+    "standalone_mod_manifests_verified": 4,
+    "xml_documents_parsed": 14,
+    "zip_packages_match_sources": 4,
+    "checksums_file": "安装包/SHA256SUMS.txt",
+    "original_logs_saves_databases_and_dependency_caches_included": false
+  },
+  "notes": [
+    "Lua regression tests used locally installed dependencies matching the committed lockfile; dependencies are not bundled.",
+    "Historical reports for the pantheon and multi-select mod remain offline checks.",
+    "AI behavior, balance, and multiplayer performance are not validated by package checks."
+  ]
+}

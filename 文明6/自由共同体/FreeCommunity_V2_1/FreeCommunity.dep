@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetObjects..GameDependencyData>
+  <ID>
+    <name text="FreeCommunity" />
+    <id text="fe482d2e-e38b-50cc-9644-1e009b0ba021" />
+  </ID>
+  <RequiredGameArtIDs>
+    <Element>
+      <name text="Expansion2" />
+      <id text="b1b63999-6b16-4dd2-a5b6-eb19794aa8ca" />
+    </Element>
+    <Element>
+      <name text="GranColombia_Maya" />
+      <id text="89B8DAD9-EAE5-4D47-9686-A63A54846A2C" />
+    </Element>
+  </RequiredGameArtIDs>
+  <SystemDependencies>
+    <Element>
+      <ConsumerName text="Civilizations" />
+      <ArtDefDependencyPaths>
+        <Element text="Civilizations.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Cultures" />
+      <ArtDefDependencyPaths>
+        <Element text="Civilizations.artdef" />
+        <Element text="Cultures.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Improvements" />
+      <ArtDefDependencyPaths>
+        <Element text="Improvements.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="IndirectGrid" />
+      <ArtDefDependencyPaths>
+        <Element text="Improvements.artdef" />
+        <Element text="Districts.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Landmarks" />
+      <ArtDefDependencyPaths>
+        <Element text="Districts.artdef" />
+        <Element text="Improvements.artdef" />
+        <Element text="Cultures.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies>
+        <Element text="CityBuildings" />
+        <Element text="TileBase" />
+        <Element text="RouteDecalMaterial" />
+      </LibraryDependencies>
+      <LoadsLibraries>true</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="StrategicView_Sprite" />
+      <ArtDefDependencyPaths>
+        <Element text="Districts.artdef" />
+        <Element text="Improvements.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="LeaderFallback" />
+      <ArtDefDependencyPaths>
+        <Element text="FallbackLeaders.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies>
+        <Element text="LeaderFallback" />
+      </LibraryDependencies>
+      <LoadsLibraries>true</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Audio" />
+      <ArtDefDependencyPaths>
+        <Element text="Civilizations.artdef" />
+        <Element text="Districts.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Units" />
+      <ArtDefDependencyPaths>
+        <Element text="Cultures.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies>
+        <Element text="Unit" />
+      </LibraryDependencies>
+      <LoadsLibraries>true</LoadsLibraries>
+    </Element>
+  </SystemDependencies>
+  <ArtDefDependencies>
+    <Element>
+      <ArtDefPath text="Civilizations.artdef" />
+      <ArtDefDependencyPaths />
+    </Element>
+    <Element>
+      <ArtDefPath text="Cultures.artdef" />
+      <ArtDefDependencyPaths />
+    </Element>
+    <Element>
+      <ArtDefPath text="FallbackLeaders.artdef" />
+      <ArtDefDependencyPaths />
+    </Element>
+    <Element>
+      <ArtDefPath text="Improvements.artdef" />
+      <ArtDefDependencyPaths />
+    </Element>
+    <Element>
+      <ArtDefPath text="Districts.artdef" />
+      <ArtDefDependencyPaths />
+    </Element>
+  </ArtDefDependencies>
+  <LibraryDependencies />
+</AssetObjects..GameDependencyData>

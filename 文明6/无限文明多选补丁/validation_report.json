@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "mod_id": "c89327ca-1a6b-5d08-9251-f0bd388598f4",
+  "slots": {
+    "UA": 5,
+    "LA": 5,
+    "UU_LU": 8,
+    "UD": 8,
+    "UB": 8
+  },
+  "xml_files_parsed": 14,
+  "selection_branches_tested": 272,
+  "choices_per_new_category": 16,
+  "unique_traits_available": 31,
+  "simultaneously_granted_district_building_traits": 16,
+  "duplicate_selection": "passed",
+  "no_selection": "passed",
+  "missing_dlc_traits": "passed",
+  "manifest_file_and_criteria_references": "passed",
+  "original_mod_unchanged": true,
+  "schema_source": "Local DebugConfiguration.sqlite and DebugGameplay.sqlite, read-only source connections with in-memory copies",
+  "in_game_tested": false
+}

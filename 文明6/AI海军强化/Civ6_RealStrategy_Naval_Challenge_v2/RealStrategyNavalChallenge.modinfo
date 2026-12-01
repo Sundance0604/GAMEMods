@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="c4cf83a8-1c0c-4483-b7ec-64dc41fa9207" version="2">
+  <Properties>
+    <Name>Real Strategy - Naval Challenge (海军强化补丁)</Name>
+    <Description>为单人或仅有1名真人的LAN海图对战增加AI的造船、港口和海军远程舰优先级。推荐与Real Strategy和Late Game AI搭配，仅改变AI评价权重，不保证AI行为。</Description>
+    <Teaser>强化海图AI海军规模 - 针对Real Strategy</Teaser>
+    <Authors>Custom local patch</Authors>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <InGameActions>
+    <UpdateDatabase id="RS_NavalChallenge_Gameplay">
+      <Properties>
+        <LoadOrder>20000</LoadOrder>
+      </Properties>
+      <File>RealStrategyNavalChallenge.sql</File>
+    </UpdateDatabase>
+  </InGameActions>
+  <Files>
+    <File>RealStrategyNavalChallenge.sql</File>
+  </Files>
+</Mod>

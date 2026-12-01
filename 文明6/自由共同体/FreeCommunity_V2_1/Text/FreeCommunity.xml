@@ -1,0 +1,287 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_FC21_CIV_NAME" Language="zh_Hans_CN">
+      <Text>自由共同体</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CIV_NAME" Language="en_US">
+      <Text>Free Community</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CIV_DESC" Language="zh_Hans_CN">
+      <Text>自由共同体文明</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CIV_DESC" Language="en_US">
+      <Text>Free Community civilization</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CIV_ADJ" Language="zh_Hans_CN">
+      <Text>自由共同体的</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CIV_ADJ" Language="en_US">
+      <Text>Free Community</Text>
+    </Row>
+    <Row Tag="LOC_FC21_LEADER_NAME" Language="zh_Hans_CN">
+      <Text>共同体议会</Text>
+    </Row>
+    <Row Tag="LOC_FC21_LEADER_NAME" Language="en_US">
+      <Text>Community Council</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UA_NAME" Language="zh_Hans_CN">
+      <Text>自由共同体</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UA_NAME" Language="en_US">
+      <Text>Free Community</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UA_DESC" Language="zh_Hans_CN">
+      <Text>所有军事政策槽转换为通配政策槽。通配槽中每启用一张非军事政策卡，所有城市获得+1 [ICON_Production] 生产力；每提升一级政体，该数值增加2。酋邦为0级，T0至T4每张卡分别提供+1/+3/+5/+7/+9。原生和转换而来的通配槽均适用；经济槽与外交槽中的卡不计入。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UA_DESC" Language="en_US">
+      <Text>All Military policy slots become Wildcard slots. Each non-Military policy in a Wildcard slot grants +1 Production to every city, plus 2 per government tier. Chiefdom is tier 0: tiers 0–4 grant +1/+3/+5/+7/+9 per eligible policy. Includes both native and converted Wildcard slots.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_LA_NAME" Language="zh_Hans_CN">
+      <Text>三相之力</Text>
+    </Row>
+    <Row Tag="LOC_FC21_LA_NAME" Language="en_US">
+      <Text>Threefold Power</Text>
+    </Row>
+    <Row Tag="LOC_FC21_TRINITY_ADJ" Language="zh_Hans_CN">
+      <Text>来自三相之力的+{1_num}相邻加成。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_TRINITY_ADJ" Language="en_US">
+      <Text>+{1_num} adjacency from Threefold Power.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_LA_DESC" Language="zh_Hans_CN">
+      <Text>圣地、学院、剧院广场每相邻一个另外两类区域，额外获得+3对应产出的相邻加成，可跨城市累计。同类区域及其他区域不提供本能力的额外加成，原版相邻规则正常保留。三种区域建造速度+100%（与北条时宗的半价机制相同），使用原版区域及其全部外观。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_LA_DESC" Language="en_US">
+      <Text>Each Holy Site, Campus and Theater Square gains +3 additional adjacency for every adjacent district of either of the other two types, including districts of neighboring cities. Same-type and unrelated districts provide only their normal adjacency. These three districts receive +100% construction Production using Hojo Tokimune’s mechanism, and retain all original artwork.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_SHELTER_NAME" Language="zh_Hans_CN">
+      <Text>收容所</Text>
+    </Row>
+    <Row Tag="LOC_FC21_SHELTER_NAME" Language="en_US">
+      <Text>Shelter</Text>
+    </Row>
+    <Row Tag="LOC_FC21_SHELTER_DESC" Language="zh_Hans_CN">
+      <Text>砌砖科技（金字塔所需科技）解锁，由建造者修建。只能修在冻土、冻土丘陵、沙漠、沙漠丘陵，可修在沙漠泛滥平原。不限制建造数量，允许相邻建造。+1 [ICON_Food] 食物、+1 [ICON_Production] 生产力；研究教育科技后，全国收容所提升至+2食物、+2生产力、+1 [ICON_Faith] 信仰。使用大哥伦比亚庄园的图标与模型；地块产出需要市民工作。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_SHELTER_DESC" Language="en_US">
+      <Text>Builder improvement unlocked at Masonry, the Pyramids technology. Only on Tundra, Tundra Hills, Desert or Desert Hills, including Desert Floodplains. No per-city limit; adjacent Shelters are allowed. +1 Food and +1 Production; Education upgrades all Shelters to +2 Food, +2 Production and +1 Faith. Uses the Hacienda icon and model. Tile yields require a working citizen.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UD_NAME" Language="zh_Hans_CN">
+      <Text>自由结社</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UD_NAME" Language="en_US">
+      <Text>Free Association</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UD_DESC" Language="zh_Hans_CN">
+      <Text>替代社区的特色区域，启蒙运动市政解锁，建造成本降低50%。保留原版社区基于魅力的住房机制与外观。每相邻一个圣地、学院或剧院广场，+3 [ICON_Food] 食物与+3 [ICON_Gold] 金币。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UD_DESC" Language="en_US">
+      <Text>Unique Neighborhood replacement unlocked at The Enlightenment, with 50% lower construction cost. Retains the original Neighborhood appearance and Appeal-based Housing. +3 Food and +3 Gold for each adjacent Holy Site, Campus or Theater Square.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UI_NAME" Language="zh_Hans_CN">
+      <Text>城市地标</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UI_NAME" Language="en_US">
+      <Text>City Landmark</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UI_DESC" Language="zh_Hans_CN">
+      <Text>技艺市政解锁，由建造者建造，每座城市限建一个。仅可建于平坦草原、平原及其泛滥平原。+3 [ICON_Food] 食物、+3 [ICON_Production] 生产力与+1 [ICON_Gold] 金币；土木工程市政解锁后提升至+6食物、+6生产力与+3金币。使用西班牙传教团的图标与模型。需要市民工作此地块才能获取地块产出。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_UI_DESC" Language="en_US">
+      <Text>Builder improvement unlocked at Craftsmanship. One per city, on flat Grassland, Plains or their Floodplains only. +3 Food, +3 Production and +1 Gold, increasing to +6 Food, +6 Production and +3 Gold at Civil Engineering. Uses Spain’s Mission icon and model. Tile yields require a citizen to work the tile.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_LOADING" Language="zh_Hans_CN">
+      <Text>文化不是繁荣之后的奢侈品，而是创造繁荣的生产要素。以文化推动制度进步，以自由结社汇聚城市力量。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_LOADING" Language="en_US">
+      <Text>Culture creates prosperity. Advance your institutions and bring the cities together through free association.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_STATUS" Language="zh_Hans_CN">
+      <Text>制度红利：T{1}，通配槽非军事政策 {2} 张，每城 +{3} [ICON_Production] 生产力。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_STATUS" Language="en_US">
+      <Text>Institutional dividend: T{1}, {2} eligible policies, +{3} Production per city.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_1" Language="zh_Hans_CN">
+      <Text>共生</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_1" Language="en_US">
+      <Text>Symbiosis</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_2" Language="zh_Hans_CN">
+      <Text>启明</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_2" Language="en_US">
+      <Text>Enlightenment</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_3" Language="zh_Hans_CN">
+      <Text>知行</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_3" Language="en_US">
+      <Text>Praxis</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_4" Language="zh_Hans_CN">
+      <Text>新章</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_4" Language="en_US">
+      <Text>New Charter</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_5" Language="zh_Hans_CN">
+      <Text>和光</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_5" Language="en_US">
+      <Text>Concord</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_6" Language="zh_Hans_CN">
+      <Text>明理</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_6" Language="en_US">
+      <Text>Reason</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_7" Language="zh_Hans_CN">
+      <Text>同舟</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_7" Language="en_US">
+      <Text>Solidarity</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_8" Language="zh_Hans_CN">
+      <Text>求真</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_8" Language="en_US">
+      <Text>Inquiry</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_9" Language="zh_Hans_CN">
+      <Text>新知</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_9" Language="en_US">
+      <Text>Discovery</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_10" Language="zh_Hans_CN">
+      <Text>广益</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_10" Language="en_US">
+      <Text>Commonweal</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_11" Language="zh_Hans_CN">
+      <Text>望舒</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_11" Language="en_US">
+      <Text>Moonrise</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_12" Language="zh_Hans_CN">
+      <Text>长风</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_12" Language="en_US">
+      <Text>Longwind</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_13" Language="zh_Hans_CN">
+      <Text>青禾</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_13" Language="en_US">
+      <Text>Greenfields</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_14" Language="zh_Hans_CN">
+      <Text>星桥</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_14" Language="en_US">
+      <Text>Starbridge</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_15" Language="zh_Hans_CN">
+      <Text>云川</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_15" Language="en_US">
+      <Text>Cloudriver</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_16" Language="zh_Hans_CN">
+      <Text>丰宁</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_16" Language="en_US">
+      <Text>Prosperity</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_17" Language="zh_Hans_CN">
+      <Text>清和</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_17" Language="en_US">
+      <Text>Serenity</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_18" Language="zh_Hans_CN">
+      <Text>观澜</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_18" Language="en_US">
+      <Text>Tidewatch</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_19" Language="zh_Hans_CN">
+      <Text>远志</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_19" Language="en_US">
+      <Text>Aspiration</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_20" Language="zh_Hans_CN">
+      <Text>春晖</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_20" Language="en_US">
+      <Text>Springlight</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_21" Language="zh_Hans_CN">
+      <Text>新民</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_21" Language="en_US">
+      <Text>Renewal</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_22" Language="zh_Hans_CN">
+      <Text>文汇</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_22" Language="en_US">
+      <Text>Scholarhaven</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_23" Language="zh_Hans_CN">
+      <Text>开元</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_23" Language="en_US">
+      <Text>New Dawn</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_24" Language="zh_Hans_CN">
+      <Text>自由港</Text>
+    </Row>
+    <Row Tag="LOC_FC21_CITY_24" Language="en_US">
+      <Text>Freeport</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ADJ_DISTRICT_HOLY_SITE" Language="zh_Hans_CN">
+      <Text>来自相邻圣地的+{1_num}相邻加成。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ADJ_DISTRICT_HOLY_SITE" Language="en_US">
+      <Text>+{1_num} from an adjacent Holy Site.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ASSOC_ADJ_DISTRICT_HOLY_SITE" Language="zh_Hans_CN">
+      <Text>来自相邻圣地的+{1_num}产出。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ASSOC_ADJ_DISTRICT_HOLY_SITE" Language="en_US">
+      <Text>+{1_num} from an adjacent Holy Site.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ADJ_DISTRICT_CAMPUS" Language="zh_Hans_CN">
+      <Text>来自相邻学院的+{1_num}相邻加成。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ADJ_DISTRICT_CAMPUS" Language="en_US">
+      <Text>+{1_num} from an adjacent Campus.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ASSOC_ADJ_DISTRICT_CAMPUS" Language="zh_Hans_CN">
+      <Text>来自相邻学院的+{1_num}产出。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ASSOC_ADJ_DISTRICT_CAMPUS" Language="en_US">
+      <Text>+{1_num} from an adjacent Campus.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ADJ_DISTRICT_THEATER" Language="zh_Hans_CN">
+      <Text>来自相邻剧院广场的+{1_num}相邻加成。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ADJ_DISTRICT_THEATER" Language="en_US">
+      <Text>+{1_num} from an adjacent Theater Square.</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ASSOC_ADJ_DISTRICT_THEATER" Language="zh_Hans_CN">
+      <Text>来自相邻剧院广场的+{1_num}产出。</Text>
+    </Row>
+    <Row Tag="LOC_FC21_ASSOC_ADJ_DISTRICT_THEATER" Language="en_US">
+      <Text>+{1_num} from an adjacent Theater Square.</Text>
+    </Row>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+backup_before_fix/
+runtime_diagnostics/
+*.log
+*.sqlite
+*.sqlite-*
+*.Civ6Save
+*.Civ6Map
+文明6/自由共同体/FreeCommunity_V2_1.zip
+文明6/无限文明多选补丁/output/

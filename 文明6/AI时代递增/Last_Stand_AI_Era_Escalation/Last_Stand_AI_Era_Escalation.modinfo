@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="90f12d37-6b8f-4b74-a4e0-76cb1f023917" version="1">
+  <Properties>
+    <Name>Last Stand - AI Era Escalation</Name>
+    <Description>For Gathering Storm. From the Classical World Era, each new World Era gives AI major civilizations an additional +5 percent city yields (Food, Production, Science, Culture, Faith, Gold) and +10 percent military-unit production. Linear cumulative bonuses. Humans and city-states unaffected.</Description>
+    <Teaser>World Era scaling: +5% city yields and +10% military production per era for AI only.</Teaser>
+    <Authors>Custom local test mod</Authors>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <CompatibleVersions>2.0</CompatibleVersions>
+  </Properties>
+  <ActionCriteria>
+    <Criteria id="LS_GS_RULESET">
+      <RuleSetInUse>RULESET_EXPANSION_2</RuleSetInUse>
+    </Criteria>
+  </ActionCriteria>
+  <Files>
+    <File>AI_Era_Bonuses.sql</File>
+  </Files>
+  <Components>
+    <UpdateDatabase id="LS_AI_Era_Escalation_Database" criteria="LS_GS_RULESET">
+      <Properties><LoadOrder>20000</LoadOrder></Properties>
+      <Items><File>AI_Era_Bonuses.sql</File></Items>
+    </UpdateDatabase>
+  </Components>
+</Mod>

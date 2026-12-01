@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Mod id="fe482d2e-e38b-50cc-9644-1e009b0ba021" version="26">
+  <Properties>
+    <Name>自由共同体 · V2.1 / Free Community</Name>
+    <Description>文化驱动制度，制度创造生产力。三相异类区域相邻、传教团城市地标与收容所。需要风云变幻及玛雅/大哥伦比亚DLC。</Description>
+    <Authors>Local custom civilization</Authors>
+    <Teaser>自由共同体 V2.1</Teaser>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <AffectsSavedGames>1</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Gathering Storm" />
+    <Mod id="9DE86512-DE1A-400D-8C0A-AB46EBBF76B9" title="GranColombia_Maya" />
+  </Dependencies>
+  <FrontEndActions>
+    <UpdateDatabase id="FC21_FrontEndActions_Data">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Config/Players.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="FC21_FrontEndActions_Text">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Text/FreeCommunity.xml</File>
+    </UpdateText>
+    <UpdateIcons id="FC21_FrontEndActions_Icons">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Config/Icons.sql</File>
+    </UpdateIcons>
+    <UpdateColors id="FC21_FrontEndActions_Colors">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Config/Colors.xml</File>
+    </UpdateColors>
+    <UpdateArt id="FC21_FrontEndActions_Art">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>FreeCommunity.dep</File>
+    </UpdateArt>
+  </FrontEndActions>
+  <InGameActions>
+    <UpdateDatabase id="FC21_InGameActions_Data">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Data/FreeCommunity.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="FC21_InGameActions_Text">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Text/FreeCommunity.xml</File>
+    </UpdateText>
+    <UpdateIcons id="FC21_InGameActions_Icons">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Config/Icons.sql</File>
+    </UpdateIcons>
+    <UpdateColors id="FC21_InGameActions_Colors">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Config/Colors.xml</File>
+    </UpdateColors>
+    <UpdateArt id="FC21_InGameActions_Art">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>FreeCommunity.dep</File>
+    </UpdateArt>
+    <AddGameplayScripts id="FC21_Gameplay">
+      <File>Scripts/Gameplay.lua</File>
+    </AddGameplayScripts>
+    <ImportFiles id="FC21_Import">
+      <File>Scripts/Bridge.lua</File>
+    </ImportFiles>
+    <AddUserInterfaces id="FC21_Bridge">
+      <Properties>
+        <Context>InGame</Context>
+      </Properties>
+      <File>Scripts/Bridge.xml</File>
+    </AddUserInterfaces>
+  </InGameActions>
+  <Files>
+    <File>ArtDefs/Civilizations.artdef</File>
+    <File>ArtDefs/Cultures.artdef</File>
+    <File>ArtDefs/Districts.artdef</File>
+    <File>ArtDefs/FallbackLeaders.artdef</File>
+    <File>ArtDefs/Improvements.artdef</File>
+    <File>Config/Colors.xml</File>
+    <File>Config/Icons.sql</File>
+    <File>Config/Players.sql</File>
+    <File>Data/FreeCommunity.sql</File>
+    <File>FreeCommunity.dep</File>
+    <File>Scripts/Bridge.lua</File>
+    <File>Scripts/Bridge.xml</File>
+    <File>Scripts/Gameplay.lua</File>
+    <File>Text/FreeCommunity.xml</File>
+  </Files>
+</Mod>

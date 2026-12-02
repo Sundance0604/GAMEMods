@@ -120,7 +120,8 @@ def build_data():
             aid=f'FC21_ASSOC_{base}_{y}'
             insert('Adjacency_YieldChanges',ID=aid,Description='LOC_FC21_ASSOC_ADJ_'+base,YieldType=y,YieldChange=3,TilesRequired=1,AdjacentDistrict=base)
             insert('District_Adjacencies',DistrictType=UD,YieldChangeId=aid)
-    modifier('FC21_MILITARY_TO_WILDCARD','MODIFIER_PLAYER_CULTURE_REPLACE_GOVERNMENT_SLOTS',{'ReplacedGovernmentSlotType':'SLOT_MILITARY','AddedGovernmentSlotType':'SLOT_WILDCARD'},UA)
+    # Match America's Founding Fathers: omitting ReplacesAll converts only one slot.
+    modifier('FC21_MILITARY_TO_WILDCARD','MODIFIER_PLAYER_CULTURE_REPLACE_GOVERNMENT_SLOTS',{'ReplacedGovernmentSlotType':'SLOT_MILITARY','AddedGovernmentSlotType':'SLOT_WILDCARD','ReplacesAll':1},UA)
     # The shipped engine exposes PROPERTY_MATCHES for plots, not players.
     # Gate each city's yield with the corresponding city-center plot properties.
     for bit in range(16):
@@ -269,7 +270,7 @@ def build_art():
     xml('FreeCommunity.dep',dep)
 
 def manifest():
-    root=ET.Element('Mod',id=MODID,version='27'); p=ET.SubElement(root,'Properties')
+    root=ET.Element('Mod',id=MODID,version='28'); p=ET.SubElement(root,'Properties')
     for key,value in [('Name','自由共同体 · V2.1 / Free Community'),('Description','文化驱动制度，制度创造生产力。三相异类区域相邻、传教团城市地标与收容所。需要风云变幻及玛雅/大哥伦比亚DLC。'),('Authors','Local custom civilization'),('Teaser','自由共同体 V2.1'),('CompatibleVersions','2.0'),('AffectsSavedGames','1')]: ET.SubElement(p,key).text=value
     deps=ET.SubElement(root,'Dependencies'); ET.SubElement(deps,'Mod',id='4873eb62-8ccc-4574-b784-dda455e74e68',title='Gathering Storm')
     for folder in ['GranColombia_Maya']:

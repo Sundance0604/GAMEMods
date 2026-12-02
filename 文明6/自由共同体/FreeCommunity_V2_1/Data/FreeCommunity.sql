@@ -877,6 +877,7 @@ INSERT INTO "District_Adjacencies" ("DistrictType", "YieldChangeId") VALUES ('DI
 INSERT INTO "Modifiers" ("ModifierId", "ModifierType", "OwnerRequirementSetId", "SubjectRequirementSetId") VALUES ('FC21_MILITARY_TO_WILDCARD', 'MODIFIER_PLAYER_CULTURE_REPLACE_GOVERNMENT_SLOTS', NULL, NULL);
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_MILITARY_TO_WILDCARD', 'ReplacedGovernmentSlotType', 'SLOT_MILITARY');
 INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_MILITARY_TO_WILDCARD', 'AddedGovernmentSlotType', 'SLOT_WILDCARD');
+INSERT INTO "ModifierArguments" ("ModifierId", "Name", "Value") VALUES ('FC21_MILITARY_TO_WILDCARD', 'ReplacesAll', 1);
 INSERT INTO "TraitModifiers" ("TraitType", "ModifierId") VALUES ('TRAIT_FC21_FREE_COMMUNITY', 'FC21_MILITARY_TO_WILDCARD');
 INSERT INTO "Requirements" ("RequirementId", "RequirementType") VALUES ('FC21_PRODUCTION_BIT_0', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
 INSERT INTO "RequirementArguments" ("RequirementId", "Name", "Value") VALUES ('FC21_PRODUCTION_BIT_0', 'PropertyName', 'FC21_PRODUCTION_BIT_0');

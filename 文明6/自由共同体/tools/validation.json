@@ -1,10 +1,15 @@
 {
-  "passed": 248,
+  "passed": 253,
   "checks": [
     "Gameplay SQL loads without new broken foreign keys: set()",
     "Every requirement type is registered in the shipped engine database",
     "Every modifier type has a registered effect and collection",
     "No changes to vanilla or other mod rows",
+    "Shipped America Founding Fathers uses the same native slot replacement effect",
+    "Shipped America replaces every Diplomatic slot via ReplacesAll=true",
+    "Loaded native America arguments normalize ReplacesAll=true to 1",
+    "Generated Free Community effect replaces ALL Military slots with Wildcards (ReplacesAll=1)",
+    "Military-slot replacement belongs only to Free Community civilization ability",
     "DISTRICT_HOLY_SITE remains vanilla, no replacement district",
     "DISTRICT_HOLY_SITE original data untouched",
     "DISTRICT_HOLY_SITE uses Hojo native +100% production",
@@ -71,7 +76,7 @@
     "FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6 uses native district adjacency for the correct receiver and yield",
     "FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6 integer group size and amount have no appeal dependency",
     "FC21_ADJ_DISTRICT_HOLY_SITE_N6_M6 exact city state flag selects the rule",
-    "DISTRICT_HOLY_SITE all 15,625 six-neighbor arrangements produce exactly +3 per eligible neighbor",
+    "DISTRICT_HOLY_SITE all 15,625 six-neighbor arrangements produce exactly +2 per eligible neighbor",
     "DISTRICT_HOLY_SITE does not grant the bonus globally",
     "DISTRICT_CAMPUS remains vanilla, no replacement district",
     "DISTRICT_CAMPUS original data untouched",
@@ -139,7 +144,7 @@
     "FC21_ADJ_DISTRICT_CAMPUS_N6_M6 uses native district adjacency for the correct receiver and yield",
     "FC21_ADJ_DISTRICT_CAMPUS_N6_M6 integer group size and amount have no appeal dependency",
     "FC21_ADJ_DISTRICT_CAMPUS_N6_M6 exact city state flag selects the rule",
-    "DISTRICT_CAMPUS all 15,625 six-neighbor arrangements produce exactly +3 per eligible neighbor",
+    "DISTRICT_CAMPUS all 15,625 six-neighbor arrangements produce exactly +2 per eligible neighbor",
     "DISTRICT_CAMPUS does not grant the bonus globally",
     "DISTRICT_THEATER remains vanilla, no replacement district",
     "DISTRICT_THEATER original data untouched",
@@ -207,7 +212,7 @@
     "FC21_ADJ_DISTRICT_THEATER_N6_M6 uses native district adjacency for the correct receiver and yield",
     "FC21_ADJ_DISTRICT_THEATER_N6_M6 integer group size and amount have no appeal dependency",
     "FC21_ADJ_DISTRICT_THEATER_N6_M6 exact city state flag selects the rule",
-    "DISTRICT_THEATER all 15,625 six-neighbor arrangements produce exactly +3 per eligible neighbor",
+    "DISTRICT_THEATER all 15,625 six-neighbor arrangements produce exactly +2 per eligible neighbor",
     "DISTRICT_THEATER does not grant the bonus globally",
     "DISTRICT_FC21_ASSOCIATION costs exactly half",
     "DISTRICT_NEIGHBORHOOD unchanged",
@@ -251,14 +256,28 @@
     "ZIP integrity passes"
   ],
   "archive": "FreeCommunity_V2_1.zip",
-  "sha256": "ad6ff98c54954f070a211e9ae681a14f6077ea911a9a30d5566c1c35bd104189",
-  "manifest_version": 27,
+  "sha256": "81d8f8c9f4f9aa3f1f973a13acf2b72a6f82ff0cbc07c211c4f90c3b17523c13",
+  "manifest_version": 28,
   "threefold_adjacency_per_neighbor": 2,
+  "slot_replacement": {
+    "source": "DLC/Expansion2/Data/Expansion1_Civilizations.xml",
+    "native_modifier": "TRAIT_ALL_DIPLO_POLICY_ARE_WILDCARDS",
+    "native_arguments": {
+      "AddedGovernmentSlotType": "SLOT_WILDCARD",
+      "ReplacedGovernmentSlotType": "SLOT_DIPLOMATIC",
+      "ReplacesAll": "1"
+    },
+    "generated_arguments": {
+      "AddedGovernmentSlotType": "SLOT_WILDCARD",
+      "ReplacedGovernmentSlotType": "SLOT_MILITARY",
+      "ReplacesAll": "1"
+    }
+  },
   "in_game_tested": false,
   "player_report": {
     "date": "2026-12-02",
     "version": 26,
-    "adjacency": "Player confirmed the latest three-district adjacency fix works; not an independent full feature playtest."
+    "adjacency": "Player confirmed the version 26 adjacency fix works; this does not verify the slot conversion fix."
   },
-  "note": "This report records offline checks for version 27 (+2 adjacency). Player confirmation refers to version 26 (+3 adjacency); version 27 has not been playtested. Other rules are unchanged."
+  "note": "Offline checks for version 28 (ReplacesAll=1). Military-slot conversion and subsequent yields have NOT been verified in the game. Lua slot-conversion tests model native semantics, not the engine. Other ability values remain unchanged."
 }

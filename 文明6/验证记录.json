@@ -2,14 +2,24 @@
   "recorded_on": "2026-12-02",
   "free_community": {
     "design_version": "V2.1",
-    "manifest_version": 27,
-    "offline_database_checks_passed": 248,
-    "lua_behavior_checks_passed": 33,
-    "runtime_source_matches_player_tested_copy": "Version 27 changes only the threefold adjacency coefficient (3 to 2), localized rule text, version markers, and diagnostic expected values relative to the player-tested version 26.",
-    "player_report": "Player confirmed version 26 (+3 adjacency) succeeded; version 27 (+2 adjacency) has not been separately playtested.",
+    "manifest_version": 28,
+    "offline_database_checks_passed": 253,
+    "lua_behavior_checks_passed": 46,
+    "runtime_source_matches_player_tested_copy": "Version 28 adds only ReplacesAll=1 to gameplay SQL relative to version 27; other ability values remain unchanged. Version markers, diagnostics and documentation also updated.",
+    "player_report": "Only version 26 adjacency has a historical success report. Version 28 military-slot fix has not been playtested.",
     "independent_full_gameplay_test": false,
     "multiplayer_tested": false,
-    "threefold_adjacency_per_neighbor": 2
+    "threefold_adjacency_per_neighbor": 2,
+    "slot_replacement": {
+      "ReplacedGovernmentSlotType": "SLOT_MILITARY",
+      "AddedGovernmentSlotType": "SLOT_WILDCARD",
+      "ReplacesAll": 1,
+      "missing_parameter_regression_rejected": true,
+      "false_parameter_regression_rejected": true,
+      "gameplay_sql_changed_only_by_this_parameter": true,
+      "native_reference": "DLC/Expansion2/Data/Expansion1_Civilizations.xml: TRAIT_ALL_DIPLO_POLICY_ARE_WILDCARDS",
+      "tests": "Generated SQL arguments drive simulated slot changes; actual Bridge/Gameplay code calculates Production. No native engine test."
+    }
   },
   "infinite_civilization_patch": {
     "original_files_verified": 460,

@@ -97,5 +97,5 @@ Events.DistrictAddedToMap.Add(RefreshAll);
 Events.DistrictRemovedFromMap.Add(RefreshAll);
 Events.CityAddedToMap.Add(RefreshAll);
 Events.PlayerTurnActivated.Add(Refresh);
-print('[FC21] Gameplay revision 27 initialized; native grouped district adjacency');
+print('[FC21] Gameplay revision 28 initialized; native grouped district adjacency');
 RefreshAll();

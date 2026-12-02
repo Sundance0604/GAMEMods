@@ -13,7 +13,7 @@ ContextPtr = {SetInitHandler=function(self,f) self.Init=f; end};
 GameInfo = {
     Governments={[0]={Tier=nil},[1]={Tier='Tier1'},[2]={Tier='Tier2'},[3]={Tier='Tier3'},[4]={Tier='Tier4'}},
     GovernmentTiers={Tier1={Sorting=1},Tier2={Sorting=2},Tier3={Sorting=3},Tier4={Sorting=4}},
-    GovernmentSlots={[0]={GovernmentSlotType='SLOT_WILDCARD'},[1]={GovernmentSlotType='SLOT_ECONOMIC'},[2]={GovernmentSlotType='SLOT_DIPLOMATIC'}},
+    GovernmentSlots={[0]={GovernmentSlotType='SLOT_WILDCARD'},[1]={GovernmentSlotType='SLOT_ECONOMIC'},[2]={GovernmentSlotType='SLOT_DIPLOMATIC'},[3]={GovernmentSlotType='SLOT_MILITARY'}},
     Policies={[0]={GovernmentSlotType='SLOT_MILITARY'},[1]={GovernmentSlotType='SLOT_ECONOMIC'},[2]={GovernmentSlotType='SLOT_DIPLOMATIC'},[3]={GovernmentSlotType='SLOT_WILDCARD'},[4]={GovernmentSlotType='SLOT_GREAT_PERSON'}},
     Districts={[0]={DistrictType='DISTRICT_HOLY_SITE'},[1]={DistrictType='DISTRICT_CAMPUS'},[2]={DistrictType='DISTRICT_THEATER'},[3]={DistrictType='DISTRICT_COMMERCIAL_HUB'},[4]={DistrictType='DISTRICT_SEOWON'},[5]={DistrictType='DISTRICT_INDUSTRIAL_ZONE'}},
     DistrictReplaces={DISTRICT_SEOWON={ReplacesDistrictType='DISTRICT_CAMPUS'}}

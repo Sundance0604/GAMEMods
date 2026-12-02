@@ -8,7 +8,7 @@ import zipfile
 import xml.etree.ElementTree as ET
 from copy import deepcopy
 from pathlib import Path
-from build import CACHE, OUT, ROOT, GAME, CIV, LEADER, TRIO, UI, UD, SHELTER, pack
+from build import CACHE, OUT, ROOT, GAME, CIV, LEADER, TRIO, UI, UD, SHELTER, UA, pack
 
 checks=[]
 def check(ok,name):
@@ -58,6 +58,24 @@ check(not new_fk,'Gameplay SQL loads without new broken foreign keys: '+str(new_
 check(not list(game.execute("SELECT r.RequirementType FROM Requirements r LEFT JOIN Types t ON t.Type=r.RequirementType WHERE r.RequirementId LIKE 'FC21_%' AND t.Type IS NULL")),'Every requirement type is registered in the shipped engine database')
 check(not list(game.execute("SELECT m.ModifierType FROM Modifiers m LEFT JOIN DynamicModifiers d ON d.ModifierType=m.ModifierType WHERE m.ModifierId LIKE 'FC21_%' AND d.ModifierType IS NULL")),'Every modifier type has a registered effect and collection')
 check('UPDATE ' not in sql and 'DELETE ' not in sql,'No changes to vanilla or other mod rows')
+# Check both shipped American data and the generated SQL, so rebuilding without
+# ReplacesAll fails even if the native effect still exists in the input cache.
+native_path=GAME/'DLC/Expansion2/Data/Expansion1_Civilizations.xml'
+native_root=ET.parse(native_path).getroot()
+native_id='TRAIT_ALL_DIPLO_POLICY_ARE_WILDCARDS'
+def row_values(row):
+    return dict(row.attrib) or {child.tag:child.text for child in row}
+native_rows=lambda table:[row_values(row) for row in native_root.findall(table+'/Row') if row_values(row).get('ModifierId')==native_id]
+check(any(row.get('TraitType')=='TRAIT_CIVILIZATION_FOUNDING_FATHERS' for row in native_rows('TraitModifiers')) and any(row.get('ModifierType')=='MODIFIER_PLAYER_CULTURE_REPLACE_GOVERNMENT_SLOTS' for row in native_rows('Modifiers')),'Shipped America Founding Fathers uses the same native slot replacement effect')
+native_args={row['Name']:row['Value'] for row in native_rows('ModifierArguments')}
+check(native_args=={'ReplacedGovernmentSlotType':'SLOT_DIPLOMATIC','AddedGovernmentSlotType':'SLOT_WILDCARD','ReplacesAll':'true'},'Shipped America replaces every Diplomatic slot via ReplacesAll=true')
+cached_native_args=dict(game.execute('SELECT Name,Value FROM ModifierArguments WHERE ModifierId=?',(native_id,)))
+check(cached_native_args=={**native_args,'ReplacesAll':'1'},'Loaded native America arguments normalize ReplacesAll=true to 1')
+replacement_id='FC21_MILITARY_TO_WILDCARD'
+replacement_args=dict(game.execute('SELECT Name,Value FROM ModifierArguments WHERE ModifierId=?',(replacement_id,)))
+replacement=game.execute('SELECT ModifierType,OwnerRequirementSetId,SubjectRequirementSetId FROM Modifiers WHERE ModifierId=?',(replacement_id,)).fetchone()
+check(tuple(replacement)==('MODIFIER_PLAYER_CULTURE_REPLACE_GOVERNMENT_SLOTS',None,None) and replacement_args=={'ReplacedGovernmentSlotType':'SLOT_MILITARY','AddedGovernmentSlotType':'SLOT_WILDCARD','ReplacesAll':'1'},'Generated Free Community effect replaces ALL Military slots with Wildcards (ReplacesAll=1)')
+check([tuple(row) for row in game.execute('SELECT TraitType FROM TraitModifiers WHERE ModifierId=?',(replacement_id,))]==[(UA,)],'Military-slot replacement belongs only to Free Community civilization ability')
 for base,old,yieldtype in TRIO:
     check(not game.execute('SELECT 1 FROM Districts WHERE DistrictType=?',(old,)).fetchone(),base+' remains vanilla, no replacement district')
     check(dict(game.execute('SELECT * FROM Districts WHERE DistrictType=?',(base,)).fetchone())==originals[base],base+' original data untouched')
@@ -83,7 +101,7 @@ for base,old,yieldtype in TRIO:
         eligible=sum(v in (2,3) for v in neighborhood)
         amount,tiles=native_rules.get((eligible,total),(0,1))
         assert (total//tiles)*amount==2*eligible,(base,neighborhood)
-    check(True,base+' all 15,625 six-neighbor arrangements produce exactly +3 per eligible neighbor')
+    check(True,base+' all 15,625 six-neighbor arrangements produce exactly +2 per eligible neighbor')
     check(not list(game.execute("SELECT * FROM District_Adjacencies WHERE DistrictType=? AND YieldChangeId LIKE 'FC21_%'",(base,))),base+' does not grant the bonus globally')
 for base,new in [('DISTRICT_NEIGHBORHOOD',UD)]:
     row=dict(game.execute('SELECT * FROM Districts WHERE DistrictType=?',(new,)).fetchone())
@@ -164,6 +182,6 @@ expected=deepcopy(shelter_source); expected.find('m_Name').set('text',SHELTER)
 check(canonical(expected)==canonical(nodes(OUT/'ArtDefs/Improvements.artdef')[SHELTER]),'Shelter artwork exactly matches Hacienda while Landmark uses Mission model')
 archive=pack()
 with zipfile.ZipFile(archive) as z: check(z.testzip() is None,'ZIP integrity passes')
-result={'passed':len(checks),'checks':checks,'archive':archive.relative_to(ROOT).as_posix(),'sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'manifest_version':27,'threefold_adjacency_per_neighbor':2,'in_game_tested':False,'player_report':{'date':'2026-12-02','version':26,'adjacency':'Player confirmed the latest three-district adjacency fix works; not an independent full feature playtest.'},'note':'This report records offline checks for version 27 (+2 adjacency). Player confirmation refers to version 26 (+3 adjacency); version 27 has not been playtested. Other rules are unchanged.'}
+result={'passed':len(checks),'checks':checks,'archive':archive.relative_to(ROOT).as_posix(),'sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'manifest_version':28,'threefold_adjacency_per_neighbor':2,'slot_replacement':{'source':native_path.relative_to(GAME).as_posix(),'native_modifier':native_id,'native_arguments':cached_native_args,'generated_arguments':replacement_args},'in_game_tested':False,'player_report':{'date':'2026-12-02','version':26,'adjacency':'Player confirmed the version 26 adjacency fix works; this does not verify the slot conversion fix.'},'note':'Offline checks for version 28 (ReplacesAll=1). Military-slot conversion and subsequent yields have NOT been verified in the game. Lua slot-conversion tests model native semantics, not the engine. Other ability values remain unchanged.'}
 (Path(__file__).resolve().parent/'validation.json').write_text(json.dumps(result,indent=2,ensure_ascii=False),encoding='utf8')
 print(json.dumps({'passed':len(checks),'archive':archive.relative_to(ROOT).as_posix(),'sha256':result['sha256']},ensure_ascii=False))

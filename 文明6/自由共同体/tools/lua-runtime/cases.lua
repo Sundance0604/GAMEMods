@@ -90,3 +90,59 @@ for receiver=0,2 do
     check(AdjBonus()==6,'cross-type count and same-type exclusion for receiver '..receiver);
 end
 print('PASS '..passed..' total Lua behavior checks');
+-- Model the native replacement contract using arguments read from actual SQL.
+-- This exercises real Bridge/Gameplay scripts after GetSlotType changes, NOT
+-- the Civ VI engine. The two-Military Autocracy layout is the player's case,
+-- not an assertion about every installed version/mod's government slot counts.
+local slotIndex={SLOT_WILDCARD=0,SLOT_ECONOMIC=1,SLOT_DIPLOMATIC=2,SLOT_MILITARY=3};
+local function ConvertMilitary(slots)
+    local replaced=0;
+    for _,slot in ipairs(slots) do
+        if slot[1]==slotIndex[FC21_SLOT_REPLACEMENT.ReplacedGovernmentSlotType]
+            and (FC21_SLOT_REPLACEMENT.ReplacesAll==1 or replaced==0) then
+            slot[1]=slotIndex[FC21_SLOT_REPLACEMENT.AddedGovernmentSlotType]; replaced=replaced+1;
+        end
+    end
+    return replaced;
+end
+local function SlotCount(kind)
+    local count=0;
+    for _,slot in ipairs(Human.culture.slots) do if slot[1]==kind then count=count+1;end;end
+    return count;
+end
+Human.culture.government=1;
+Human.culture.slots={{3,1},{3,2},{1,1},{0,3}};
+check(ConvertMilitary(Human.culture.slots)==2 and SlotCount(3)==0 and SlotCount(0)==3 and SlotCount(1)==1 and #Human.culture.slots==4,'two-Military Autocracy fixture: all 2 Military -> Wildcard, economic/native slots and total preserved');
+Events.GovernmentChanged.Fire(0);
+check(Human:GetProperty('FC21_NONMILITARY_WILDCARDS')==3 and Bonus(Human.cities[1])==9 and Bonus(Human.cities[2])==9,'T1 three actual non-Military Wildcards give +9 per city');
+Human.culture.slots[1][2]=0;
+Events.GovernmentPolicyChanged.Fire(0);
+check(Human:GetProperty('FC21_NONMILITARY_WILDCARDS')==2 and Bonus(Human.cities[1])==6,'Military policy in converted Wildcard excluded');
+Human.culture.slots[2][2]=-1;
+Events.GovernmentPolicyChanged.Fire(0);
+check(Human:GetProperty('FC21_NONMILITARY_WILDCARDS')==1 and Bonus(Human.cities[1])==3,'empty converted Wildcard and ordinary economic slot excluded');
+Human.culture.slots[1][2]=1; Human.culture.slots[2][2]=2;
+Events.GovernmentPolicyChanged.Fire(0);
+check(Bonus(Human.cities[1])==9,'refilling both converted slots restores +9');
+local unchangedWrites=Map.GetPlot(1,0).writes;
+Events.GovernmentPolicyChanged.Fire(0);
+check(Map.GetPlot(1,0).writes==unchangedWrites,'converted-slot refresh remains idempotent');
+Human.culture.slots[2][1]=2;
+Events.GovernmentPolicyChanged.Fire(0);
+check(Bonus(Human.cities[1])==6,'moving a non-Military card from Wildcard to Diplomatic removes its Production');
+Human.culture.government=2;
+Human.culture.slots={{3,1},{3,2},{3,3},{0,1},{0,2},{1,1}};
+check(ConvertMilitary(Human.culture.slots)==3 and SlotCount(3)==0 and SlotCount(0)==5,'three Military slots all convert, preserving two native Wildcards');
+Events.GovernmentChanged.Fire(0);
+check(Human:GetProperty('FC21_NONMILITARY_WILDCARDS')==5 and Bonus(Human.cities[1])==25 and Bonus(Human.cities[2])==25,'T2 five actual Wildcards give +25 per city');
+Human.culture.government=3;
+Human.culture.slots={{3,1},{3,2},{3,3},{3,4},{0,1},{0,2},{1,1},{2,2}};
+check(ConvertMilitary(Human.culture.slots)==4 and SlotCount(3)==0 and SlotCount(0)==6,'four Military slots all convert, ordinary slots preserved');
+Events.GovernmentChanged.Fire(0);
+check(Human:GetProperty('FC21_NONMILITARY_WILDCARDS')==6 and Bonus(Human.cities[1])==42,'T3 six actual Wildcards give +42 per city');
+Human.culture.slots={{0,1},{1,1},{2,2}};
+check(ConvertMilitary(Human.culture.slots)==0 and SlotCount(0)==1,'government with no Military slots gains no extra slot');
+Human.culture.government=1;
+Events.LoadGameViewStateDone.Fire();
+check(Bonus(Human.cities[1])==3 and Bonus(Human.cities[2])==3,'load/downgrade with fewer actual Wildcards clears previous +42');
+print('PASS '..passed..' total Lua behavior checks, including generated-SQL slot conversion fixtures');
